@@ -121,7 +121,7 @@
     "hardware_title": "Device and fasteners",
     "details_title": "Installation notes",
     "viewer_layout": "a4-landscape-four-step",
-    "viewer_start": "page-03",
+    "viewer_start": "page-04",
     "details": [
       "Front opening: 81.6 x 40.6 mm. Retaining shoulder: 3 mm.",
       "Device envelope: 86 x 45 x 28 mm.",
@@ -203,6 +203,9 @@
       "kind": "details"
     },
     {
+      "kind": "parts"
+    },
+    {
       "kind": "instructions",
       "group": 0
     },
@@ -211,13 +214,14 @@
       "number": 5
     },
     {
-      "kind": "spacer"
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
     },
     {
-      "kind": "spacer"
-    },
-    {
-      "kind": "parts"
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
     },
     {
       "kind": "back"
