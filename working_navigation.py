@@ -225,7 +225,7 @@ def main(**kwargs):
                       "Find the numbered 3MF and local plate in the [print summary](output/main/README.md). "
                       "The combined [Bambu Studio project](output/main/) and [plate data](output/main/plates.yaml) "
                       "cover all panel-mount designs. For the box, choose one complete plate with the body and the rear option you need.", "",
-                      "Find editable 3MFs, printer settings, sources and print notes under **Parts** in each part README."])
+                      "Find each design’s 3MF and plate choices under **Parts** in its README."])
     lines.extend(["", "## Assembly", "", "Choose a holder to open its installation guide.",
                   "", "| Holder | Assembly viewer | PDF booklet |", "| --- | --- | --- |"])
     for holder, item in records:

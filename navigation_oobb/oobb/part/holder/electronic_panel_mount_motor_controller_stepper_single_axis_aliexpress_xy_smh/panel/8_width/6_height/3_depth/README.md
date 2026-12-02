@@ -250,37 +250,15 @@ One printed holder and one [XY-SMH panel-mount device](https://github.com/oomlou
 
 ### Print plates
 
-[Plate descriptions (YAML)](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/plates.yaml)
+Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-| 3MF | Plate | Plate name | Pieces | Filament slots | Source STL | Print notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| [working.3mf](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/working.3mf) | 1 | XY-SMH · Four-sided panel | 1 | 2 | [3dpr.stl](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/3dpr.stl) | Print one holder with the supplied orientation. |
+**[working.3mf](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/working.3mf)**
 
-| Setting | Value |
-| --- | --- |
-| Printer | Bambu Lab P1S |
-| Nozzle | 0.4 mm |
-| Build plate | Textured PEI Plate |
-| Process preset | oobb_base_layer_p1s |
-| Layer height | 0.2 mm |
-| Walls | 2 |
-| Infill | 30% tri-hexagon |
-| Supports | tree(auto) |
-
-| Slot | Material | Colour | Filament preset |
+| Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 2 | PLA | `#00B1B7` | Bambu PLA Basic @BBL P1S 0.4 nozzle |
+| 1 | XY-SMH · Four-sided panel | 1 | Print in the supplied orientation. |
 
-<details>
-<summary>Printable objects and slice verification</summary>
-
-| 3MF | Plate | Object | Filament slot |
-| --- | --- | --- | --- |
-| working.3mf | 1 | Holder | 2 |
-
-Bambu Studio 02.09.02.62 sliced 1 of 1 plates. No plate warnings.
-
-</details>
+[Plate details (YAML)](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/plates.yaml)
 
 ## Assembly
 

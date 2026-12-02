@@ -18,39 +18,8 @@ files:
     - name: Clip-in cutter
       filament: 2
     printed_pieces: 1
-    notes: Optional print of the cutter shape. Use the nominal STL for CAD subtraction.
-makerworld:
-  category: null
-  license: null
-  design_type: Original
-  design_credits: Oom Lout’s OOMP panel-mount catalogue supplies the device dimensions.
-    The electronics window follows the OOBB Electronics little spacer.
-  original_model_url: null
-  assembly: Use the part guide for the chosen panel or box. For the box, choose the
-    bottom wire exit, electronics window or both.
-  hardware: The box needs two M3 × 12 mm countersunk screws and two M3 nuts to fit
-    one rear plate. Chassis hardware depends on the receiving structure.
-  credit_urls:
-  - https://github.com/oomlout/oomp_electronic_panel_mount_version_5
-  - https://github.com/oomlout/oomlout_oobb_electronic_version_5
-  assembly_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5#assembly
-  category_browser_url: https://makerworld.com/en/3d-models
-  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
-  field_inputs:
-    category: single_category_choice
-    license: license_permission_choices
-    design_type: upload_type_choice
-    design_credits: description_text
-    original_model_url: source_link_for_remix
-    printer: 3mf_profile
-    nozzle_diameter_mm: 3mf_profile
-    material: 3mf_profile
-    print_settings: 3mf_profile
-    profile_name: text
-    profile_description: text
-    assembly: description_text
-    hardware: description_text
-  model_name: XY-SMH · Clip-in cutter
+    notes: Optional print. Use the nominal STL for CAD subtraction.
+print_setup:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
   filaments:
@@ -58,9 +27,6 @@ makerworld:
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
     colour: '#00B1B7'
-  material: PLA
-  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-  filament_colour: '#00B1B7'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -70,14 +36,8 @@ makerworld:
     infill_pattern: tri-hexagon
     supports_enabled: true
     support_type: tree(auto)
-  print_profiles:
-  - file: working.3mf
-    name: XY-SMH · Clip-in cutter · 1
-    description: Catalogue plate 1. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
-      infill.
 format: oobb-print-projects-v1
 scope: part
-description: Optional print of the cutter shape. Use the nominal STL for CAD subtraction.
 template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:

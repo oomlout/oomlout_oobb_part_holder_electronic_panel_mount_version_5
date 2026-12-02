@@ -32,16 +32,16 @@ def build_plates(**kwargs):
             files = [folder / ("body_3dpr.stl" if suffix else "3dpr.stl")]
             names = ["Holder"]
             plate_name = title
-            notes = "Print one holder with the supplied orientation."
+            notes = "Print in the supplied orientation."
             if suffix:
                 files.append(folder / f"{suffix}3dpr.stl")
                 option = REAR_PLATES[suffix]["label"]
                 names = ["Box body", f"Rear plate · {option}"]
                 plate_name += f" · {option}"
-                notes = "Print the body and this rear plate. Fit two M3 × 12 mm countersunk screws and two M3 nuts."
+                notes = "Box body and one rear plate."
             elif variant == "cutout_only":
                 names = ["Clip-in cutter"]
-                notes = "Optional print of the cutter shape. Use the nominal STL for CAD subtraction."
+                notes = "Optional print. Use the nominal STL for CAD subtraction."
             plates.append(SummaryPlate(
                 identity, plate_name,
                 [(name, trimesh.load_mesh(file)) for name, file in zip(names, files, strict=True)],

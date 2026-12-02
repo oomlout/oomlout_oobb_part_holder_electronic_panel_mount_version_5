@@ -5,8 +5,10 @@
    and print files. Use `python make_all.py --slice` for a release with Bambu Studio validation.
 2. Generate the combined print index and readable README in `output/main/`.
    Store each design's editable 3MF and `plates.yaml` beside its production STL
-   in `parts/<id>/`. Put the rendered plate summary in the part README's **Parts**
-   section. Keep each box rear-plate option on its own plate with a copy of the body.
+   in `parts/<id>/`. Put the 3MF links, printer, nozzle, material, plate choices
+   and piece counts in the part README's **Parts** section. Keep source hashes
+   and slice checks in the YAML. Keep each box rear-plate option on its own plate
+   with a copy of the body.
 3. Show the three installed holder variants in the main README's Assembly table.
    Link the primary viewer to GitHub Pages and the booklet to its PDF. The viewer
    opens on page 1. Keep the Parts inventory on page 3 and use the signature

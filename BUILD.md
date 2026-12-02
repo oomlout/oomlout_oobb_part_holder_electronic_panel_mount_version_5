@@ -33,8 +33,9 @@ uses a clone in `.deps/oomp_electronic_panel_mount_version_5`. Git ignores
   has three named plates, each with the same body and one rear plate. The cutter
   has its own optional print plate. Printed objects use the template's teal PLA.
 - `working_navigation.py` generates the root and part READMEs and taxonomy pages.
-  Each part's **Parts** section shows the printable pieces, settings and sources
-  from its plate index. Each leaf includes the OOMP ID and byte-checked print STL.
+  Each part's **Parts** section shows the 3MF, printer, material and plate choices
+  from its plate index. The YAML records source STLs and slice checks. Each leaf
+  includes the OOMP ID and byte-checked print STL.
   The cutter's leaf also includes the nominal solid for CAD subtraction.
 - `working_verify.py` checks the source, part and leaf IDs, navigation mesh
   hashes, local README links, manuals and hardware links. It runs at the end

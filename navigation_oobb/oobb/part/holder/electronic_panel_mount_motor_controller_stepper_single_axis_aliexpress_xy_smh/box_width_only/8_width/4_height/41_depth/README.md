@@ -294,44 +294,17 @@ One printed body, one rear plate, one [XY-SMH](https://github.com/oomlout/oomp_e
 
 ### Print plates
 
-[Plate descriptions (YAML)](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/plates.yaml)
+Bambu Lab P1S · 0.4 mm nozzle · PLA
 
-| 3MF | Plate | Plate name | Pieces | Filament slots | Source STL | Print notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| [working.3mf](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/working.3mf) | 1 | XY-SMH · Side-mount box · Bottom wire opening | 2 | 2 | [body_3dpr.stl](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/body_3dpr.stl) · [back_plate_3dpr.stl](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_3dpr.stl) | Print the body and this rear plate. Fit two M3 × 12 mm countersunk screws and two M3 nuts. |
-| [working.3mf](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/working.3mf) | 2 | XY-SMH · Side-mount box · OOBB Electronics window | 2 | 2 | [body_3dpr.stl](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/body_3dpr.stl) · [back_plate_electronics_3dpr.stl](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_electronics_3dpr.stl) | Print the body and this rear plate. Fit two M3 × 12 mm countersunk screws and two M3 nuts. |
-| [working.3mf](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/working.3mf) | 3 | XY-SMH · Side-mount box · Both openings | 2 | 2 | [body_3dpr.stl](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/body_3dpr.stl) · [back_plate_both_3dpr.stl](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_both_3dpr.stl) | Print the body and this rear plate. Fit two M3 × 12 mm countersunk screws and two M3 nuts. |
+**[working.3mf](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/working.3mf)**
 
-| Setting | Value |
-| --- | --- |
-| Printer | Bambu Lab P1S |
-| Nozzle | 0.4 mm |
-| Build plate | Textured PEI Plate |
-| Process preset | oobb_base_layer_p1s |
-| Layer height | 0.2 mm |
-| Walls | 2 |
-| Infill | 30% tri-hexagon |
-| Supports | tree(auto) |
-
-| Slot | Material | Colour | Filament preset |
+| Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 2 | PLA | `#00B1B7` | Bambu PLA Basic @BBL P1S 0.4 nozzle |
+| 1 | XY-SMH · Side-mount box · Bottom wire opening | 2 | Box body and one rear plate. |
+| 2 | XY-SMH · Side-mount box · OOBB Electronics window | 2 | Box body and one rear plate. |
+| 3 | XY-SMH · Side-mount box · Both openings | 2 | Box body and one rear plate. |
 
-<details>
-<summary>Printable objects and slice verification</summary>
-
-| 3MF | Plate | Object | Filament slot |
-| --- | --- | --- | --- |
-| working.3mf | 1 | Box body | 2 |
-| working.3mf | 1 | Rear plate · Bottom wire opening | 2 |
-| working.3mf | 2 | Box body | 2 |
-| working.3mf | 2 | Rear plate · OOBB Electronics window | 2 |
-| working.3mf | 3 | Box body | 2 |
-| working.3mf | 3 | Rear plate · Both openings | 2 |
-
-Bambu Studio 02.09.02.62 sliced 3 of 3 plates. No plate warnings.
-
-</details>
+[Plate details (YAML)](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/plates.yaml)
 
 ## Assembly
 
