@@ -292,6 +292,10 @@ taxonomy_9: ''
 
 One printed body, one rear plate, one [XY-SMH](https://github.com/oomlout/oomp_electronic_panel_mount_version_5/tree/main/parts/electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh), two M3 × 12 mm countersunk screws and two M3 hex nuts. Add four M3 nuts for a bottom patch panel or two for an OOBB Electronics plate. Use six if fitting both accessories.
 
+<!-- oobb-print-projects:start -->
+Editable Bambu Studio projects · [working.3mf](../../output/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_main/plates.yaml)
+<!-- oobb-print-projects:end -->
+
 ## Assembly
 
 1. Print the body and your choice of rear plate. Slide one M3 nut into the middle side slot on each body rail.

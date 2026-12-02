@@ -249,6 +249,10 @@ taxonomy_9: ''
 
 Use the nominal cutter mesh for a CAD subtraction.
 
+<!-- oobb-print-projects:start -->
+Editable Bambu Studio projects · [working.3mf](../../output/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth_main/plates.yaml)
+<!-- oobb-print-projects:end -->
+
 ## Assembly
 
 1. Import the positive cutter alongside the block you want to machine or print.

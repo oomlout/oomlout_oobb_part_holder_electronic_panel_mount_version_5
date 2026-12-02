@@ -248,6 +248,10 @@ taxonomy_9: ''
 
 One printed holder and one [XY-SMH panel-mount device](https://github.com/oomlout/oomp_electronic_panel_mount_version_5/tree/main/parts/electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh). Choose chassis screws to suit the receiving structure.
 
+<!-- oobb-print-projects:start -->
+Editable Bambu Studio projects · [working.3mf](../../output/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth_main/working.3mf) · [Plate descriptions](../../output/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth_main/plates.yaml)
+<!-- oobb-print-projects:end -->
+
 ## Assembly
 
 1. Print one holder using the 3D-print STL. Clear the opening and identify the front face.

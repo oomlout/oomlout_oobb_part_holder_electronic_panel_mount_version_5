@@ -18,6 +18,8 @@ def main(**kwargs):
         working_presentation.main(**kwargs)
         working_navigation.main(**kwargs)
         working_verify.main(**kwargs)
+        import working_3mf
+        working_3mf.main(filter=kwargs.get("filter", ""))
 
 
 if __name__ == "__main__":
