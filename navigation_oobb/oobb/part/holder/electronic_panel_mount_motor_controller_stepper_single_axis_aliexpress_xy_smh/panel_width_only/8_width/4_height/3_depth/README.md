@@ -248,6 +248,40 @@ taxonomy_9: ''
 
 One printed holder and one [XY-SMH panel-mount device](https://github.com/oomlout/oomp_electronic_panel_mount_version_5/tree/main/parts/electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh). Choose chassis screws to suit the receiving structure.
 
+### Print plates
+
+[Plate descriptions (YAML)](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/plates.yaml)
+
+| 3MF | Plate | Plate name | Pieces | Filament slots | Source STL | Print notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| [working.3mf](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/working.3mf) | 1 | XY-SMH · Side-mount panel | 1 | 2 | [3dpr.stl](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/3dpr.stl) | Print one holder with the supplied orientation. |
+
+| Setting | Value |
+| --- | --- |
+| Printer | Bambu Lab P1S |
+| Nozzle | 0.4 mm |
+| Build plate | Textured PEI Plate |
+| Process preset | oobb_base_layer_p1s |
+| Layer height | 0.2 mm |
+| Walls | 2 |
+| Infill | 30% tri-hexagon |
+| Supports | tree(auto) |
+
+| Slot | Material | Colour | Filament preset |
+| --- | --- | --- | --- |
+| 2 | PLA | `#00B1B7` | Bambu PLA Basic @BBL P1S 0.4 nozzle |
+
+<details>
+<summary>Printable objects and slice verification</summary>
+
+| 3MF | Plate | Object | Filament slot |
+| --- | --- | --- | --- |
+| working.3mf | 1 | Holder | 2 |
+
+Bambu Studio 02.09.02.62 sliced 1 of 1 plates. No plate warnings.
+
+</details>
+
 ## Assembly
 
 1. Print one holder using the 3D-print STL. Clear the opening and identify the front face.
@@ -264,5 +298,5 @@ One printed holder and one [XY-SMH panel-mount device](https://github.com/oomlou
 
 The gray shape represents the catalog device envelope. Clip travel and physical fit still need a sample print.
 
-[Offline HTML viewer](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/assembly/assembly_instructions.html) · [Printable PDF](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/assembly/assembly_instructions.pdf)
+[Open assembly viewer](https://oomlout.github.io/oomlout_oobb_part_holder_electronic_panel_mount_version_5/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/assembly/assembly_instructions.html) · [Printable PDF](../../../../../../../../../parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/assembly/assembly_instructions.pdf)
 <!-- oobb-presentation:end -->

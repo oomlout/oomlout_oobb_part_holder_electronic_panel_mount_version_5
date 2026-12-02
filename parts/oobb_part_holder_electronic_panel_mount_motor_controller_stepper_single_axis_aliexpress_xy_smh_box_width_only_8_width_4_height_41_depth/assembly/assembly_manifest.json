@@ -121,7 +121,6 @@
     "hardware_title": "Device and fasteners",
     "details_title": "Installation notes",
     "viewer_layout": "a4-landscape-four-step",
-    "viewer_start": "page-04",
     "details": [
       "Front opening: 81.6 x 40.6 mm. Retaining shoulder: 3 mm.",
       "Device envelope: 86 x 45 x 28 mm.",
@@ -133,7 +132,8 @@
       "AI-generated CAD images and instructions. Errors possible.",
       "Choose the bottom wire opening, the small top-right OOBB Electronics window, or both. The flat faces mate together.",
       "Load four optional M3 patch-panel nuts at the bottom opening and two M3 accessory nuts at the electronics window, as applicable. Drop them in from the rear."
-    ]
+    ],
+    "viewer_start": "page-01"
   },
   "production_stl_sha256": "8baf2713679a7b8fa64dc8169ad3fa78b061bc1e08fd1396f3d8095e2052b84f",
   "logo_sha256": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",

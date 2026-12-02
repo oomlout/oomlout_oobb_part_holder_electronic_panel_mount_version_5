@@ -15,11 +15,12 @@ def main(**kwargs):
         import working_presentation
         import working_navigation
         import working_verify
+        import working_3mf
+
         working_presentation.main(**kwargs)
+        working_3mf.main(slice_profiles=kwargs.get("slice_profiles", False), publish_readme=False)
         working_navigation.main(**kwargs)
         working_verify.main(**kwargs)
-        import working_3mf
-        working_3mf.main(filter=kwargs.get("filter", ""))
 
 
 if __name__ == "__main__":

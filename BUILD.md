@@ -5,6 +5,8 @@ From the project directory, run `python make_all.py`. The usual OOBB entry point
 OOMP v5 and OOBB v5 checkouts on its import path. The generator uses the OOBB
 rounded-rectangle, nut and screw components. Put the OpenSCAD CLI and Blender on PATH. Install the
 documentation dependencies with `python -m pip install -r requirements-presentation.txt`.
+Install the Bambu project writer dependencies with
+`python -m pip install -r components/print_profiles/requirements.txt`.
 The holder recipe records its 7 mm corner radius explicitly for reproducible builds.
 
 Shared libraries: [OOMP v5](https://github.com/oomlout/oomlout_oomp_version_5) and
@@ -22,12 +24,18 @@ uses a clone in `.deps/oomp_electronic_panel_mount_version_5`. Git ignores
 - `working_scad.py` writes nominal `true.scad` and `true.stl`, plus
   `3dpr.scad` and `3dpr.stl` with OOBB print allowances for mounting holes.
 - `working_presentation.py` renders both exported meshes in Blender and builds
-  the three installation booklets, offline viewers and inventories. The device
+  the three installation booklets, standalone viewers and inventories. The device
   is a schematic envelope derived from the OOMP dimensions. The source catalog
   has no production mesh for the device. The cutter has a CAD-use guide in its README.
+- `working_3mf.py` writes the combined project, the plate descriptions and the
+  readable [print summary](output/main/README.md) in `output/main/`. Individual
+  3MFs and their YAML indexes live next to the STLs in `parts/<id>/`. The box
+  has three named plates, each with the same body and one rear plate. The cutter
+  has its own optional print plate. Printed objects use the template's teal PLA.
 - `working_navigation.py` generates the root and part READMEs and taxonomy pages.
-  Each navigation leaf includes the OOMP ID and a byte-checked STL copy. Physical
-  holders use the production mesh and the cutter uses its nominal solid.
+  Each part's **Parts** section shows the printable pieces, settings and sources
+  from its plate index. Each leaf includes the OOMP ID and byte-checked print STL.
+  The cutter's leaf also includes the nominal solid for CAD subtraction.
 - `working_verify.py` checks the source, part and leaf IDs, navigation mesh
   hashes, local README links, manuals and hardware links. It runs at the end
   of the full build and can also be run independently before upload.
@@ -44,6 +52,16 @@ assets offline. The cover links to the holder repository. The device and
 fastener entries link to their OOMP catalog records.
 For a CAD-only rebuild, pass `run_presentation=False`. The full default build
 also refreshes the documentation. Intermediate renders live in ignored `.build/`.
+
+Run `python make_all.py --slice` for a full release check in Bambu Studio.
+Use `python working_3mf.py --slice` to rebuild and slice the print files from
+existing production meshes. Pass `--filter <id-fragment>` to that command
+for a per-design refresh. The `plates.yaml` files record the slicer results.
+
+The hosted assembly viewers open on page 1, the front cover. The Pages workflow
+deploys the standalone HTML from `main`. Each booklet places **Parts** on
+page 3, followed by the instruction grid. Workshop notes and sketches appear
+before the back cover when needed to complete the print signature.
 
 ## Fit and orientation
 

@@ -145,7 +145,7 @@ def assembly_book(folder, record, raw, **kwargs):
                 logo_svg="oomlout-LOGO-unshaded-vector.svg", logo_symbol_subpaths=3,
                 summary_view="seated", signature_pages=4, summary_step=True,
                 summary_title="Printed part", hardware_title="Panel-mount device", details_title="Installation notes",
-                viewer_layout="a4-landscape-four-step", viewer_start="page-03")
+                viewer_layout="a4-landscape-four-step")
     book["details"] = [
         f"Front opening: {d['width_cutout_mm']:g} x {d['height_cutout_mm']:g} mm. Retaining shoulder: {d['depth_cutout_mm']:g} mm.",
         f"Device envelope: {d['width_mm']:g} x {d['height_mm']:g} x {d['depth_mm']:g} mm.",

@@ -4,12 +4,16 @@ import os
 from pathlib import Path
 import re
 import shutil
+import sys
 from urllib.parse import quote
 
 import yaml
 
 from working_oomp_populate import ELECTRONICS_CATALOG, PROJECT_DESCRIPTION, PROJECT_TITLE, REAR_PLATES
-from working_presentation import CATALOG, NAMES, NOTICE
+from working_presentation import CATALOG, NAMES, NOTICE, ROOT
+
+sys.path.insert(0, str(ROOT / "components/print_profiles"))
+from print_project_readmes import render_part_print_summary
 
 ORIGIN = ("This is an entirely AI-generated coding project. The source code is largely unreadable by humans. "
           "The generated files are included so others can use and modify the designs with their own AI tools.")
@@ -17,6 +21,11 @@ DESCRIPTIONS = dict(panel="A panel with OOBB mounting holes around all four edge
                     panel_width_only="A panel with one mounting row on each side of the device.",
                     box_width_only="An open-backed box with three interchangeable rear plates.",
                     cutout_only="A positive CAD tool for cutting a clip-in pocket into a solid block.")
+VIEWER_ROOT = "https://oomlout.github.io/oomlout_oobb_part_holder_electronic_panel_mount_version_5/parts"
+
+
+def viewer_url(folder):
+    return f"{VIEWER_ROOT}/{quote(folder.name)}/assembly/assembly_instructions.html"
 
 
 def relative(target, page):
@@ -49,12 +58,12 @@ def assembly_lines(record, folder, page, **kwargs):
             lines.extend([f'   <a href="{img}"><img src="{img}" width="310" alt="Installation step {number}"></a>', ""])
     if not cutter:
         lines.extend(["The gray shape represents the catalog device envelope. Clip travel and physical fit still need a sample print.", "",
-                      f"[Offline HTML viewer]({relative(assembly / 'assembly_instructions.html', page)}) · "
+                      f"[Open assembly viewer]({viewer_url(folder)}) · "
                       f"[Printable PDF]({relative(assembly / 'assembly_instructions.pdf', page)})"])
     return lines
 
 
-def part_lines(record, folder, leaf, page):
+def part_lines(record, folder, leaf, page, root):
     d = record["oobb_details"]
     variant = d["variant"]
     name = record["device_label"].replace("_", "-").upper()
@@ -112,7 +121,11 @@ def part_lines(record, folder, leaf, page):
                      "and two M3 hex nuts. Add four M3 nuts for a bottom patch panel or two for an OOBB Electronics plate. "
                      "Use six if fitting both accessories.")
     lines.extend(["<details>", "<summary>Complete OOMP metadata</summary>", "", fence + "yaml", metadata,
-                  fence, "", "</details>", "", "## Parts", "", inventory, "", "## Assembly", ""])
+                  fence, "", "</details>", "", "## Parts", "", inventory, ""])
+    print_summary = render_part_print_summary(folder, page.parent, root)
+    if print_summary:
+        lines.extend([print_summary, ""])
+    lines.extend(["## Assembly", ""])
     lines.extend(assembly_lines(record, folder, page))
     return lines
 
@@ -169,16 +182,18 @@ def main(**kwargs):
         branch.mkdir(parents=True, exist_ok=True)
         leaves[branch] = folder
         (branch / "oomp_id.txt").write_text(part_id + "\n", encoding="utf-8")
-        source = folder / ("true.stl" if record["taxonomy_5"] == "cutout_only" else "3dpr.stl")
-        shutil.copyfile(source, branch / source.name)
+        meshes = ["3dpr.stl"]
+        if record["taxonomy_5"] == "cutout_only":
+            meshes.append("true.stl")
         if record["taxonomy_5"] == "box_width_only":
-            for prefix in ("body_", *REAR_PLATES):
-                name = f"{prefix}3dpr.stl"
-                shutil.copyfile(folder / name, branch / name)
-        if not filecmp.cmp(source, branch / source.name, shallow=False):
-            raise IOError(f"Navigation mesh differs from {source}")
+            meshes.extend(f"{prefix}3dpr.stl" for prefix in ("body_", *REAR_PLATES))
+        for name in meshes:
+            source = folder / name
+            shutil.copyfile(source, branch / name)
+            if not filecmp.cmp(source, branch / name, shallow=False):
+                raise IOError(f"Navigation mesh differs from {source}")
         for page in (folder / "README.md", branch / "README.md"):
-            write_page(page, part_lines(record, folder, branch, page))
+            write_page(page, part_lines(record, folder, branch, page, root))
     for branch, options in children.items():
         page = branch / "README.md"
         lines = [f"# {branch.name.replace('_', ' ')}", "", "[Up one level](../)", ""]
@@ -205,16 +220,21 @@ def main(**kwargs):
              "and bottom edges free of front mounting rows. Choose the positive cutter to design your own enclosure.", "",
              "Sizes are shown as grid width × grid height × depth in millimetres.", ""]
     lines.extend(catalog_rows(records, page))
-    lines.extend(["", "## Assembly", "", "### Four-sided panel", ""])
-    lines.extend(assembly_lines(record, folder, page))
-    box = next((pair for pair in records if pair[1]["taxonomy_5"] == "box_width_only"
-                and pair[1]["source_oomp_id"] == record["source_oomp_id"]), None)
-    if box:
-        box_folder, box_record = box
-        plate_options = relative(box_folder, page) + "#rear-plate-options"
-        lines.extend(["", "### Side-mount box with rear plate", "",
-                      f"Choose a bottom wire opening, a top-right electronics window, or both. [Rear plate options and print files]({plate_options})", ""])
-        lines.extend(assembly_lines(box_record, box_folder, page))
+    if (root / "output/main/README.md").is_file():
+        lines.extend(["", "## 3D Print", "",
+                      "Find the numbered 3MF and local plate in the [print summary](output/main/README.md). "
+                      "The combined [Bambu Studio project](output/main/) and [plate data](output/main/plates.yaml) "
+                      "cover all panel-mount designs. For the box, choose one complete plate with the body and the rear option you need.", "",
+                      "Find editable 3MFs, printer settings, sources and print notes under **Parts** in each part README."])
+    lines.extend(["", "## Assembly", "", "Choose a holder to open its installation guide.",
+                  "", "| Holder | Assembly viewer | PDF booklet |", "| --- | --- | --- |"])
+    for holder, item in records:
+        style = item["taxonomy_5"]
+        if style == "cutout_only":
+            continue
+        label = f"{item['device_label'].replace('_', '-').upper()} · {NAMES[style]}"
+        pdf = relative(holder / "assembly/assembly_instructions.pdf", page)
+        lines.append(f"| [{label}]({relative(holder, page)}) | [Open viewer]({viewer_url(holder)}) | [PDF]({pdf}) |")
     write_page(page, lines)
 
 

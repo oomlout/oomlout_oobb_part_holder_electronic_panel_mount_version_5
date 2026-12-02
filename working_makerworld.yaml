@@ -1,0 +1,7 @@
+design_credits: Oom Lout’s OOMP panel-mount catalogue supplies the device dimensions. The electronics window follows the OOBB Electronics little spacer.
+credit_urls:
+  - https://github.com/oomlout/oomp_electronic_panel_mount_version_5
+  - https://github.com/oomlout/oomlout_oobb_electronic_version_5
+assembly: Use the part guide for the chosen panel or box. For the box, choose the bottom wire exit, electronics window or both.
+hardware: The box needs two M3 × 12 mm countersunk screws and two M3 nuts to fit one rear plate. Chassis hardware depends on the receiving structure.
+assembly_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5#assembly

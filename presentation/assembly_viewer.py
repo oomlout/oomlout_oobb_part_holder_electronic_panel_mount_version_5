@@ -42,7 +42,7 @@ def publish(**kwargs):
                     links.append(dict(url=link['uri'], rect=[rect.x0/page.rect.width, rect.y0/page.rect.height, rect.width/page.rect.width, rect.height/page.rect.height]))
             slides.append(dict(id=key, label=label, image=key, number=index, kind=kind, steps=numbers, links=links))
     assert len(slides) == len(data['book_pages'])
-    payload = dict(slides=slides, images=images, start=book['viewer_start'], layout=book['viewer_layout'], paper_mm=[297,210], step_count=len(data['steps']))
+    payload = dict(slides=slides, images=images, start=slides[0]['id'], layout=book['viewer_layout'], paper_mm=[297,210], step_count=len(data['steps']))
     template = Path(__file__).with_name('assembly_viewer.html').read_text(encoding='utf-8')
     result = template.replace('__TITLE__', html.escape(book['cover_title']+' | Assembly instructions'))
     result = result.replace('__PROJECT_URL__', html.escape(book['project_url'], quote=True))

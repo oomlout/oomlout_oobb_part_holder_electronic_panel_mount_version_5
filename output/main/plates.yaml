@@ -4,12 +4,12 @@ max_plates_per_file: 9
 total_plates: 6
 files:
 - file: working.3mf
-  sha256: a695e618fadd7a7001bf5fc07a154629cd46d5d65e4a284a0bdd2c17fb667b6e
+  sha256: fb95cf736918035dda5db129899a10a52adc5a2fa055b3dcd45933a0db7f0dec
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth
-    name: xy_smh / box width only / Back Plate
+    name: XY-SMH · Side-mount box · Bottom wire opening
     source_stls:
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/body_3dpr.stl
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_3dpr.stl
@@ -17,16 +17,17 @@ files:
     - d03bde7e0a7846e2a95752536fa1a83a2e8f9316ce40cfddc47ae9d3dfa8f452
     - 4bbece1df17431c284fae41bc77aba260ccadbafe4544dfb5275463158ed1f30
     objects:
-    - name: Holder
-      filament: 1
-    - name: Back Plate
-      filament: 1
+    - name: Box body
+      filament: 2
+    - name: Rear plate · Bottom wire opening
+      filament: 2
     printed_pieces: 2
-    notes: Print one holder and the selected rear plate where applicable.
+    notes: Print the body and this rear plate. Fit two M3 × 12 mm countersunk screws
+      and two M3 nuts.
   - plate: 2
     catalogue_plate: 2
     part_id: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth
-    name: xy_smh / box width only / Back Plate Electronics
+    name: XY-SMH · Side-mount box · OOBB Electronics window
     source_stls:
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/body_3dpr.stl
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_electronics_3dpr.stl
@@ -34,16 +35,17 @@ files:
     - d03bde7e0a7846e2a95752536fa1a83a2e8f9316ce40cfddc47ae9d3dfa8f452
     - a5c0817b97457a1bd3a97e67d70be2c76b119460343902829709c6a0a632715c
     objects:
-    - name: Holder
-      filament: 1
-    - name: Back Plate Electronics
-      filament: 1
+    - name: Box body
+      filament: 2
+    - name: Rear plate · OOBB Electronics window
+      filament: 2
     printed_pieces: 2
-    notes: Print one holder and the selected rear plate where applicable.
+    notes: Print the body and this rear plate. Fit two M3 × 12 mm countersunk screws
+      and two M3 nuts.
   - plate: 3
     catalogue_plate: 3
     part_id: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth
-    name: xy_smh / box width only / Back Plate Both
+    name: XY-SMH · Side-mount box · Both openings
     source_stls:
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/body_3dpr.stl
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_both_3dpr.stl
@@ -51,59 +53,67 @@ files:
     - d03bde7e0a7846e2a95752536fa1a83a2e8f9316ce40cfddc47ae9d3dfa8f452
     - 1ed356f39af7b7256b5489794539855b0a55c165fd11d8b64c29e518e3103fab
     objects:
-    - name: Holder
-      filament: 1
-    - name: Back Plate Both
-      filament: 1
+    - name: Box body
+      filament: 2
+    - name: Rear plate · Both openings
+      filament: 2
     printed_pieces: 2
-    notes: Print one holder and the selected rear plate where applicable.
+    notes: Print the body and this rear plate. Fit two M3 × 12 mm countersunk screws
+      and two M3 nuts.
   - plate: 4
     catalogue_plate: 4
     part_id: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth
-    name: xy_smh / cutout only
+    name: XY-SMH · Clip-in cutter
     source_stls:
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth/3dpr.stl
     source_sha256:
     - d52131791483a7766a99025aef0d03d584cf5b61b4563c379e96920e1cb63bab
     objects:
-    - name: Holder
-      filament: 1
+    - name: Clip-in cutter
+      filament: 2
     printed_pieces: 1
-    notes: Print one holder and the selected rear plate where applicable.
+    notes: Optional print of the cutter shape. Use the nominal STL for CAD subtraction.
   - plate: 5
     catalogue_plate: 5
     part_id: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth
-    name: xy_smh / panel
+    name: XY-SMH · Four-sided panel
     source_stls:
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/3dpr.stl
     source_sha256:
     - 6e4cef92620dcda62f85bca906c875378b5137b57a502f9b4cf060f1daeaff24
     objects:
     - name: Holder
-      filament: 1
+      filament: 2
     printed_pieces: 1
-    notes: Print one holder and the selected rear plate where applicable.
+    notes: Print one holder with the supplied orientation.
   - plate: 6
     catalogue_plate: 6
     part_id: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth
-    name: xy_smh / panel width only
+    name: XY-SMH · Side-mount panel
     source_stls:
     - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/3dpr.stl
     source_sha256:
     - abb8139e7abb38e54b10d5c62fabd63bb61ddd2da897ce4a703a137f276f228c
     objects:
     - name: Holder
-      filament: 1
+      filament: 2
     printed_pieces: 1
-    notes: Print one holder and the selected rear plate where applicable.
+    notes: Print one holder with the supplied orientation.
 makerworld:
   category: null
   license: null
   design_type: Original
-  design_credits: null
+  design_credits: Oom Lout’s OOMP panel-mount catalogue supplies the device dimensions.
+    The electronics window follows the OOBB Electronics little spacer.
   original_model_url: null
-  assembly: null
-  hardware: null
+  assembly: Use the part guide for the chosen panel or box. For the box, choose the
+    bottom wire exit, electronics window or both.
+  hardware: The box needs two M3 × 12 mm countersunk screws and two M3 nuts to fit
+    one rear plate. Chassis hardware depends on the receiving structure.
+  credit_urls:
+  - https://github.com/oomlout/oomp_electronic_panel_mount_version_5
+  - https://github.com/oomlout/oomlout_oobb_electronic_version_5
+  assembly_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5#assembly
   category_browser_url: https://makerworld.com/en/3d-models
   category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
   field_inputs:
@@ -124,13 +134,13 @@ makerworld:
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
   filaments:
-  - slot: 1
+  - slot: 2
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-    colour: '#000000'
+    colour: '#00B1B7'
   material: PLA
   filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-  filament_colour: '#000000'
+  filament_colour: '#00B1B7'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -152,48 +162,48 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: a695e618fadd7a7001bf5fc07a154629cd46d5d65e4a284a0bdd2c17fb667b6e
+  sha256: fb95cf736918035dda5db129899a10a52adc5a2fa055b3dcd45933a0db7f0dec
   slicer: Bambu Studio 02.09.02.62
   plates:
   - plate: 1
     objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
+    - 2
     gcode_bytes: 6608963
     warnings: ''
   - plate: 2
     objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
+    - 2
     gcode_bytes: 6581330
     warnings: ''
   - plate: 3
     objects: 2
     filament_changes: 0
     filament_slots:
-    - 1
+    - 2
     gcode_bytes: 6712764
     warnings: ''
   - plate: 4
     objects: 1
     filament_changes: 0
     filament_slots:
-    - 1
+    - 2
     gcode_bytes: 1546645
     warnings: ''
   - plate: 5
     objects: 1
     filament_changes: 0
     filament_slots:
-    - 1
+    - 2
     gcode_bytes: 1281121
     warnings: ''
   - plate: 6
     objects: 1
     filament_changes: 0
     filament_slots:
-    - 1
+    - 2
     gcode_bytes: 548613
     warnings: ''

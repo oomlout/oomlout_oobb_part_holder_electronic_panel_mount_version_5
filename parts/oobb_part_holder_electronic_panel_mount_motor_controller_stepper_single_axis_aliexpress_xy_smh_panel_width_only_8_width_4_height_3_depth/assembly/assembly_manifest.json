@@ -82,7 +82,6 @@
     "hardware_title": "Panel-mount device",
     "details_title": "Installation notes",
     "viewer_layout": "a4-landscape-four-step",
-    "viewer_start": "page-04",
     "details": [
       "Front opening: 81.6 x 40.6 mm. Retaining shoulder: 3 mm.",
       "Device envelope: 86 x 45 x 28 mm.",
@@ -92,7 +91,8 @@
       "Clip engagement and physical fit still need a sample print.",
       "Regenerate the CAD, booklet and offline viewer with python make_all.py.",
       "AI-generated CAD images and instructions. Errors possible."
-    ]
+    ],
+    "viewer_start": "page-01"
   },
   "production_stl_sha256": "abb8139e7abb38e54b10d5c62fabd63bb61ddd2da897ce4a703a137f276f228c",
   "logo_sha256": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",

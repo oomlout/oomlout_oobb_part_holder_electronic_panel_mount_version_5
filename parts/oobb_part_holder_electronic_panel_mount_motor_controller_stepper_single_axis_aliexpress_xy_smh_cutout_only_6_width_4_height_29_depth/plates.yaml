@@ -1,32 +1,39 @@
-project: xy_smh / panel width only
+project: XY-SMH · Clip-in cutter
 source_paths_relative_to: repository root
 max_plates_per_file: 9
 total_plates: 1
 files:
 - file: working.3mf
-  sha256: b8a86a50a4344fa445f680c0f2427e9524ec7f5551e9087ba765e3941fa020a0
+  sha256: fb87193078bc1ccad55374a77301a1c00d12e32778b0019ea85b9090739fc4e4
   plates:
   - plate: 1
     catalogue_plate: 1
-    part_id: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth
-    name: xy_smh / panel width only
+    part_id: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth
+    name: XY-SMH · Clip-in cutter
     source_stls:
-    - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth/3dpr.stl
+    - parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth/3dpr.stl
     source_sha256:
-    - abb8139e7abb38e54b10d5c62fabd63bb61ddd2da897ce4a703a137f276f228c
+    - d52131791483a7766a99025aef0d03d584cf5b61b4563c379e96920e1cb63bab
     objects:
-    - name: Holder
-      filament: 1
+    - name: Clip-in cutter
+      filament: 2
     printed_pieces: 1
-    notes: Print one holder and the selected rear plate where applicable.
+    notes: Optional print of the cutter shape. Use the nominal STL for CAD subtraction.
 makerworld:
   category: null
   license: null
   design_type: Original
-  design_credits: null
+  design_credits: Oom Lout’s OOMP panel-mount catalogue supplies the device dimensions.
+    The electronics window follows the OOBB Electronics little spacer.
   original_model_url: null
-  assembly: null
-  hardware: null
+  assembly: Use the part guide for the chosen panel or box. For the box, choose the
+    bottom wire exit, electronics window or both.
+  hardware: The box needs two M3 × 12 mm countersunk screws and two M3 nuts to fit
+    one rear plate. Chassis hardware depends on the receiving structure.
+  credit_urls:
+  - https://github.com/oomlout/oomp_electronic_panel_mount_version_5
+  - https://github.com/oomlout/oomlout_oobb_electronic_version_5
+  assembly_url: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5#assembly
   category_browser_url: https://makerworld.com/en/3d-models
   category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
   field_inputs:
@@ -43,17 +50,17 @@ makerworld:
     profile_description: text
     assembly: description_text
     hardware: description_text
-  model_name: xy_smh / panel width only
+  model_name: XY-SMH · Clip-in cutter
   printer: Bambu Lab P1S
   nozzle_diameter_mm: 0.4
   filaments:
-  - slot: 1
+  - slot: 2
     material: PLA
     preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-    colour: '#000000'
+    colour: '#00B1B7'
   material: PLA
   filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
-  filament_colour: '#000000'
+  filament_colour: '#00B1B7'
   print_settings:
     process: oobb_base_layer_p1s
     build_plate: Textured PEI Plate
@@ -65,23 +72,23 @@ makerworld:
     support_type: tree(auto)
   print_profiles:
   - file: working.3mf
-    name: xy_smh / panel width only · 1
+    name: XY-SMH · Clip-in cutter · 1
     description: Catalogue plate 1. PLA, 0.2 mm layers, 2 walls and 30% tri-hexagon
       infill.
 format: oobb-print-projects-v1
 scope: part
-description: Print one holder and the selected rear plate where applicable.
+description: Optional print of the cutter shape. Use the nominal STL for CAD subtraction.
 template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: b8a86a50a4344fa445f680c0f2427e9524ec7f5551e9087ba765e3941fa020a0
+  sha256: fb87193078bc1ccad55374a77301a1c00d12e32778b0019ea85b9090739fc4e4
   slicer: Bambu Studio 02.09.02.62
   plates:
   - plate: 1
     objects: 1
     filament_changes: 0
     filament_slots:
-    - 1
-    gcode_bytes: 548610
+    - 2
+    gcode_bytes: 1546655
     warnings: ''
