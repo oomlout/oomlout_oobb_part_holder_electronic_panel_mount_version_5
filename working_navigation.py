@@ -232,10 +232,11 @@ def main(**kwargs):
                       "Find each design’s 3MF and plate choices under **Parts** in its README."])
     lines.extend(["", "## Assembly", "", "Choose a holder to open its installation guide.",
                   "", "| Holder | Assembly viewer | PDF booklet |", "| --- | --- | --- |"])
-    for holder, item in records:
+    assembly_order = {"panel_width_only": 0, "panel": 1, "box_width_only": 2}
+    holders = (pair for pair in records if pair[1]["taxonomy_5"] != "cutout_only")
+    for holder, item in sorted(holders, key=lambda pair: (
+            pair[1]["source_oomp_id"], assembly_order.get(pair[1]["taxonomy_5"], len(assembly_order)))):
         style = item["taxonomy_5"]
-        if style == "cutout_only":
-            continue
         label = f"{item['device_label'].replace('_', '-').upper()} · {NAMES[style]}"
         pdf = relative(holder / "assembly/assembly_instructions.pdf", page)
         lines.append(f"| [{label}]({relative(holder, page)}) | [Open viewer]({viewer_url(holder)}) | [PDF]({pdf}) |")
