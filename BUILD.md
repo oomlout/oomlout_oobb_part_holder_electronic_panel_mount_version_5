@@ -54,6 +54,11 @@ fastener entries link to their OOMP catalog records.
 For a CAD-only rebuild, pass `run_presentation=False`. The full default build
 also refreshes the documentation. Intermediate renders live in ignored `.build/`.
 
+The workshop photo lives at `source_file/image_main/working.jpg`.
+`python working_navigation.py` rebuilds the README image and both catalogue
+crops via the vendored OOBB generator at
+`presentation/scripts/lib/working_image_main.py`.
+
 Run `python make_all.py --slice` for a full release check in Bambu Studio.
 Use `python working_3mf.py --slice` to rebuild and slice the print files from
 existing production meshes. Pass `--filter <id-fragment>` to that command

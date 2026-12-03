@@ -11,6 +11,7 @@ import yaml
 
 from working_oomp_populate import ELECTRONICS_CATALOG, PROJECT_DESCRIPTION, PROJECT_TITLE, REAR_PLATES
 from working_presentation import CATALOG, NAMES, NOTICE, ROOT
+from presentation.scripts.lib.working_image_main import main_image_markdown
 
 sys.path.insert(0, str(ROOT / "components/print_profiles"))
 from print_project_readmes import render_part_print_summary
@@ -207,9 +208,12 @@ def main(**kwargs):
     folder, record = next(pair for pair in records if pair[1]["taxonomy_5"] == "panel")
     name = record["device_label"].replace("_", "-").upper() + " four-sided panel"
     part_url = relative(folder, page)
+    hero = main_image_markdown(root=root, alt="Workshop photo of an XY-SMH controller in a teal OOBB holder")
+    if hero is None:
+        hero = f"[![{name}]({relative(folder / '3dpr_presentation.png', page)})]({part_url})"
     lines = [f"# {PROJECT_TITLE}", "", NOTICE, "", "## Summary", "", PROJECT_DESCRIPTION, "",
              f"Device dimensions come from the [OOMP panel-mount catalog]({CATALOG}) maintained by [Oom Lout](https://github.com/oomlout).",
-             "", ORIGIN, "", f"[![{name}]({relative(folder / '3dpr_presentation.png', page)})]({part_url})", "",
+             "", ORIGIN, "", hero, "",
              f"[{name}]({part_url})", "", "## Details", "",
              f"[Browse the {len(records)} entries by taxonomy]({relative(leaves.get(discovery, discovery), page)}). "
              "After the style, width and height count 15 mm OOBB grid units. Depth is in millimetres. "
