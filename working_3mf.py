@@ -28,14 +28,17 @@ def build_plates(**kwargs):
         variant = record["oobb_details"]["variant"]
         device = record["device_label"].replace("_", "-").upper()
         title = f"{device} · {NAMES[variant]}"
-        for suffix in (REAR_PLATES if variant == "box_width_only" else ("",)):
-            files = [folder / ("body_3dpr.stl" if suffix else "3dpr.stl")]
+        for number, suffix in enumerate(REAR_PLATES if variant == "box_width_only" else ("",), 1):
+            selected = [p for p in record["printed_pieces"] if number in p["plates"]]
+            prefixes = [p["prefix"] for p in selected]
+            if prefixes != (["body_", suffix] if suffix else [""]):
+                raise ValueError(f"Invalid print selection for {identity} plate {number}")
+            files = [folder / f"{prefix}3dpr.stl" for prefix in prefixes]
             names = ["Holder"]
             plate_name = title
             notes = "Print in the supplied orientation."
             if suffix:
-                files.append(folder / f"{suffix}3dpr.stl")
-                option = REAR_PLATES[suffix]["label"]
+                option = selected[1]["name"]
                 names = ["Box body", f"Rear plate · {option}"]
                 plate_name += f" · {option}"
                 notes = "Box body and one rear plate."

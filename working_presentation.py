@@ -4,7 +4,8 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
-import subprocess
+from working_render_cache import render
+import working_pieces
 
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 import yaml
@@ -54,8 +55,7 @@ def render_jobs(records, **kwargs):
                                      views=["inside_plate", "outside_plate"]))
     job_path = cache / "render_jobs.json"
     job_path.write_text(json.dumps(jobs, indent=2), encoding="utf-8")
-    subprocess.run([blender, "--background", "--factory-startup", "--python-exit-code", "1",
-                    "--python", str(ROOT / "presentation/render_holder.py"), "--", str(job_path)], check=True)
+    render(jobs=jobs, cache=cache, blender=blender, force_render=kwargs.get("force_render", False))
     return cache
 
 
@@ -110,7 +110,10 @@ def assembly_book(folder, record, raw, **kwargs):
     label = record["device_label"].replace("_", "-").upper()
     style_name = NAMES[record["taxonomy_5"]]
     d = record["oobb_details"]
-    parts = dict(holder=dict(key="holder", name=style_name, id=record["id"], quantity=1),
+    project_url = kwargs.get("project_url") or PROJECT_URL
+    rows = json.loads((folder/"pieces.json").read_bytes())
+    alternatives = []
+    parts = dict(holder=working_pieces.guide_piece(rows[0], project_url, "holder"),
                  device=dict(key="device", name=label, id=source_id, quantity=1,
                              md5=digest, md5_6_alpha=code, short_label=f"oom.lt/a/{code}",
                              identity_provenance="OOMP panel-mount catalog record",
@@ -119,7 +122,9 @@ def assembly_book(folder, record, raw, **kwargs):
     additions = dict(part_holder={"holder": 1}, aligned={"device": 1}, seated={})
     printed_keys = ["holder"]
     if d["variant"] == "box_width_only":
-        parts["plate"] = dict(key="plate", name="Rear cable plate", quantity=1, id=record["id"]+"/back_plate")
+        for row in rows[1:]:
+            alternatives.append(working_pieces.guide_piece(row, project_url, "plate"))
+        parts["plate"] = alternatives[0]
         printed_keys.append("plate")
         for key, name, part_id, code, repo in (
             ("nut", "M3 hex nut", "hardware_nut_m3", "3vb5b", "oomlout_oomp_version_1_messy"),
@@ -141,32 +146,33 @@ def assembly_book(folder, record, raw, **kwargs):
                  font_body_pt=7, font_url_prefix_pt=4.8)
     book = dict(cover_title=style_name, cover_subtitle=f"{label} / {d['width']} x {d['height']} OOBB",
                 project_name="oomlout_oobb_part_holder_electronic_panel_mount_version_5",
-                project_url=kwargs.get("project_url") or PROJECT_URL,
+                project_url=project_url, holder_url=f"{project_url}/tree/main/parts/{folder.name}",
+                viewer_url=f"https://oomlout.github.io/{PROJECT_URL.rsplit('/',1)[1]}/parts/{folder.name}/assembly/assembly_instructions.html",
+                parts_title="Parts",
                 logo_svg="oomlout-LOGO-unshaded-vector.svg", logo_symbol_subpaths=3,
                 summary_view="seated", signature_pages=4, summary_step=True,
                 summary_title="Printed part", hardware_title="Panel-mount device", details_title="Installation notes",
                 viewer_layout="a4-landscape-four-step")
     book["details"] = [
-        f"Front opening: {d['width_cutout_mm']:g} x {d['height_cutout_mm']:g} mm. Retaining shoulder: {d['depth_cutout_mm']:g} mm.",
-        f"Device envelope: {d['width_mm']:g} x {d['height_mm']:g} x {d['depth_mm']:g} mm.",
-        "The gray envelope shows insertion direction. The catalog supplies dimensions only. Controls and clips are omitted.",
-        "The compact OOMP code identifies the purchased device. Its link opens the source catalog record.",
-        "Print one holder. Chassis fasteners depend on the receiving structure.",
-        "Clip engagement and physical fit still need a sample print.",
-        "Regenerate the CAD, booklet and offline viewer with python make_all.py.", NOTICE]
+        f"The {d['width_cutout_mm']:g} × {d['height_cutout_mm']:g} mm opening has a {d['depth_cutout_mm']:g} mm retaining shoulder.",
+        f"The gray {d['width_mm']:g} × {d['height_mm']:g} × {d['depth_mm']:g} mm device envelope omits controls and clips.",
+        *(f"{i}. {step['action']}" for i, step in enumerate(steps, 1)),
+        "Choose chassis fasteners for the receiving structure. Check clip engagement on a sample print.", NOTICE]
     output = folder / "assembly"
     output.mkdir(exist_ok=True)
     mesh_hash = hashlib.sha256((folder / "3dpr.stl").read_bytes()).hexdigest()
-    data = dict(configuration_title=f"{style_name} / {label}", parts=parts, printed_keys=printed_keys,
+    data = dict(rear_options=alternatives, source_hashes=working_pieces.source_hashes(folder),
+                configuration_title=f"{style_name} / {label}", parts=parts, printed_keys=printed_keys,
                 physical_item_count=sum(item["quantity"] for item in parts.values()),
                 steps=steps, style=style, book=book, production_stl_sha256=mesh_hash,
-                logo_sha256=hashlib.sha256((ROOT / "presentation" / book["logo_svg"]).read_bytes()).hexdigest())
+                logo_sha256=working_pieces.source_hash(ROOT / "presentation" / book["logo_svg"]))
     if d["variant"] == "box_width_only":
+        book["summary_title"] = "Body and one rear plate"
+        book["parts_title"] = "Parts for plate 1"
         book["hardware_title"] = "Device and fasteners"
         book["summary_view"] = "joined"
-        book["details"][4] = "The print STL contains the body and all three rear plates. Choose one plate for assembly and secure it with two M3 screws."
-        book["details"].append("Choose the bottom wire opening, the small top-right OOBB Electronics window, or both. The flat faces mate together.")
-        book["details"].append("Load four optional M3 patch-panel nuts at the bottom opening and two M3 accessory nuts at the electronics window, as applicable. Drop them in from the rear.")
+        book["details"].insert(2, "Choose one plate in the box 3MF. Each includes a body and one rear plate. The combined STL contains all three rear options.")
+        book["details"].append("The pictures show plate 1. Substitute either alternative at step 4. The flat faces mate together.")
         data["body_stl_sha256"] = hashlib.sha256((folder / "body_3dpr.stl").read_bytes()).hexdigest()
         data["rear_plate_stl_sha256"] = {
             prefix: hashlib.sha256((folder / f"{prefix}3dpr.stl").read_bytes()).hexdigest()
@@ -178,11 +184,24 @@ def assembly_book(folder, record, raw, **kwargs):
     shutil.copyfile(raw / (book["summary_view"] + ".png"), raw / "book_cover.png")
     assembly_booklet.publish(output=output, data=data, raw=raw)
     assembly_booklet.review_outputs(output=output, data=data)
+    fields = ["key", "name", "quantity", "id", "md5", "md5_6_alpha", "short_url", "source_url", "steps", "plate", "optional_accessory_nuts"]
+    def inventory(target, options):
+        with target.open("w", newline="", encoding="utf-8-sig") as stream:
+            writer = csv.DictWriter(stream, fieldnames=fields, extrasaction="ignore", lineterminator="\n")
+            writer.writeheader()
+            for number, selection in enumerate(options, 1):
+                for key, item in selection.items():
+                    used = ",".join(str(i) for i, step in enumerate(steps, 1) if key in step["loose_parts"])
+                    writer.writerow(dict(item, steps=used, plate=number, optional_accessory_nuts=item["accessory_nuts"] if key == "plate" else ""))
+    illustrated = []
+    illustrated.append(parts)
+    inventory(output/"parts.csv", illustrated)
+    if alternatives:
+        options = []
+        for rear in alternatives:
+            options.append(dict(parts, plate=rear))
+        inventory(output/"options.csv", options)
     assembly_viewer.publish(output=output, data=data)
-    with (output / "parts.csv").open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(dict.fromkeys(k for item in parts.values() for k in item)))
-        writer.writeheader()
-        writer.writerows(parts.values())
 
 
 def main(**kwargs):
@@ -203,6 +222,7 @@ def main(**kwargs):
                 for prefix in REAR_PLATES:
                     plate_raw = raw if prefix == "back_plate_" else raw / prefix.rstrip("_")
                     catalog_sheet(folder, record, plate_raw, mode, plate_prefix=prefix)
+        working_pieces.publish(folder=folder, record=record, raw=cache / folder.name / "3dpr")
         if record["taxonomy_5"] != "cutout_only":
             assembly_book(folder, record, cache / folder.name / "3dpr", **kwargs)
 

@@ -1,0 +1,21 @@
+parent: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth
+index: 1
+role: cutter
+name: Clip-in cutter
+folder: part_1
+step: null
+links:
+  a: https://oom.lt/a/3qnxpj_1
+  bip: https://oom.lt/bip/garlic_voice_forward_coil_1
+  md5: https://oom.lt/md5/5fdead_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth_1
+usage: Use the nominal STL for CAD subtraction. Printing the cutter is optional.
+plates:
+- 1
+prefix: ''
+hashes:
+  3dpr.stl: d52131791483a7766a99025aef0d03d584cf5b61b4563c379e96920e1cb63bab
+  3dpr.scad: 552dbf2c2c4004662685d6e05ca770fd1b75964a250cff76e4c80b70e6c91b08
+  true.stl: d52131791483a7766a99025aef0d03d584cf5b61b4563c379e96920e1cb63bab
+  true.scad: 552dbf2c2c4004662685d6e05ca770fd1b75964a250cff76e4c80b70e6c91b08
+preview_sha256: d120982676b845036964dfce23e411e3fdd01db7d4299ccf534e93d522df022e

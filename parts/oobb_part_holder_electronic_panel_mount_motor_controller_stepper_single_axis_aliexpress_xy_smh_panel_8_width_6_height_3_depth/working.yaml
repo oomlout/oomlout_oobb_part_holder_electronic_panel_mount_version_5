@@ -21,6 +21,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: cactusloungehorror
 bip_39_3_word_space: cactus lounge horror
 bip_39_3_word_underscore: cactus_lounge_horror
+bip_39_4_word_array:
+- cactus
+- lounge
+- horror
+- follow
+bip_39_4_word_no_space: cactusloungehorrorfollow
+bip_39_4_word_space: cactus lounge horror follow
+bip_39_4_word_underscore: cactus_lounge_horror_follow
 bip_39_full_array:
 - cactus
 - lounge
@@ -50,8 +58,9 @@ md5_10_upper: 201089B6AD
 md5_5: '20108'
 md5_5_upper: '20108'
 md5_6: '201089'
-md5_6_alpha: 191ft
-md5_6_alpha_upper: 191FT
+md5_6_alpha: 191ftp
+md5_6_alpha_legacy: 191ft
+md5_6_alpha_upper: 191FTP
 md5_6_upper: '201089'
 name: Oobb Part Holder Electronic Panel Mount Motor Controller Stepper Single Axis
   Aliexpress Xy Smh Panel 8 Width 6 Height 3 Depth
@@ -80,6 +89,14 @@ oobb_details:
   width_cutout_mm: 81.6
   width_mm: 86
 oomp_key: oomp_oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth
+printed_pieces:
+- index: 1
+  name: Four-sided panel
+  plates:
+  - 1
+  prefix: ''
+  role: holder
+  step: 1
 source_device_url: https://github.com/oomlout/oomp_electronic_panel_mount_version_5/tree/main/parts/electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 source_oomp_id: electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 taxonomy_1: oobb

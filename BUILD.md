@@ -17,9 +17,12 @@ The build reads every `parts/*/working.yaml` in
 uses a clone in `.deps/oomp_electronic_panel_mount_version_5`. Git ignores
 `.deps/`. Update the chosen checkout to build from a newer catalog revision.
 
-- `working_oomp_populate.py` derives four entries per device and writes their
+- `working_populate.py` loads [per-design records](config/part_details/).
+  `working_oomp_populate.py` derives four entries per device and writes their
   definitions under `parts_source/`. Edit the fit and wall defaults in
-  `holder_entries`.
+  `holder_entries`. See the [rebuild procedure](README_AI.md).
+- `working_pieces.py` publishes the individual nominal and printable files as
+  numbered pieces. The box has a shared body and three alternative rear plates.
 - `working_oomp.py` materializes the selected entries under `parts/`.
 - `working_scad.py` writes nominal `true.scad` and `true.stl`, plus
   `3dpr.scad` and `3dpr.stl` with OOBB print allowances for mounting holes.

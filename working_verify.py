@@ -1,5 +1,6 @@
 """Check the local links, navigation copies and manuals before upload."""
 import hashlib
+import csv
 import json
 from pathlib import Path
 import re
@@ -8,6 +9,7 @@ from urllib.parse import unquote, urlsplit
 import fitz
 import yaml
 from working_oomp_populate import REAR_PLATES
+from working_pieces import source_hash
 
 
 def sha256(path):
@@ -56,6 +58,59 @@ def check_print_index(root, folder):
     return identities
 
 
+def check_pieces(root, folder, record):
+    definition = yaml.safe_load((root/"config/part_details"/folder.name/"working.yaml").read_bytes())
+    rows = json.loads((folder/"pieces.json").read_bytes())
+    assert definition["printed_pieces"] == record["printed_pieces"]
+    assert {leaf.name for leaf in folder.glob("part_*") if leaf.is_dir()} == {p["folder"] for p in rows}
+    for spec, row in zip(record["printed_pieces"], rows, strict=True):
+        assert all(row[k] == v for k,v in spec.items())
+        leaf = folder / f"part_{spec['index']}"
+        assert row["parent"] == folder.name and row["folder"] == leaf.name
+        assert yaml.safe_load((leaf / "piece.yaml").read_bytes()) == row
+        for name in ("3dpr.stl", "true.stl", "3dpr.scad", "true.scad"):
+            assert source_hash(folder / (spec["prefix"]+name)) == source_hash(leaf/name) == row["hashes"][name]
+        assert sha256(leaf / "3dpr.png") == row["preview_sha256"]
+        check_readme(leaf / "README.md")
+    check_readme(folder / "README_AI.md")
+    projects = yaml.safe_load((folder/"plates.yaml").read_bytes())
+    for volume in projects["files"]:
+        for plate in volume["plates"]:
+            selected = [item for item in rows if plate["catalogue_plate"] in item["plates"]]
+            assert len(selected) == plate["printed_pieces"]
+            assert [item["hashes"]["3dpr.stl"] for item in selected] == plate["source_sha256"]
+
+
+def check_inventory(root, assembly, manifest):
+    for name, expected in manifest["source_hashes"].items():
+        assert source_hash(root/name) == expected, name
+    with (assembly/"parts.csv").open(encoding="utf-8-sig", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    assert len(rows) == len(manifest["parts"])
+    assert sum(int(row["quantity"]) for row in rows) == manifest["physical_item_count"]
+    for row in rows:
+        item = manifest["parts"][row["key"]]
+        assert item["id"] == row["id"] and item["source_url"] == row["source_url"]
+        assert int(row["quantity"]) == item["quantity"]
+        if row["key"] in manifest["printed_keys"]:
+            assert (root/"parts"/item["id"]/"piece.yaml").is_file()
+            assert row["steps"] == str(item["step"])
+    with fitz.open(assembly/"assembly_instructions.pdf") as book:
+        for page in (2,3):
+            assert {row["source_url"] for row in rows} == {link["uri"] for link in book[page].get_links()}
+        if manifest["rear_options"]:
+            assert {p["source_url"] for p in manifest["rear_options"]} == {link["uri"] for link in book[1].get_links()}
+            with (assembly/"options.csv").open(encoding="utf-8-sig", newline="") as stream:
+                selections = list(csv.DictReader(stream))
+            assert len(selections) == len(rows) * len(REAR_PLATES)
+            for number, rear in enumerate(manifest["rear_options"], 1):
+                expected_ids = {row["id"] for row in rows if row["key"] != "plate"} | {rear["id"]}
+                choice = [p for p in selections if int(p["plate"]) == number]
+                assert {p["id"] for p in choice} == expected_ids
+                assert sum(int(p["quantity"]) for p in choice) == manifest["physical_item_count"]
+                assert [int(p["optional_accessory_nuts"]) for p in choice if p["key"] == "plate"] == [rear["accessory_nuts"]]
+
+
 def main(**kwargs):
     root = Path(kwargs.get("root", ".")).resolve()
     nav = root / "navigation_oobb"
@@ -81,6 +136,7 @@ def main(**kwargs):
                 if (folder / name).stat().st_size == 0:
                     raise ValueError(f"Empty production file: {folder / name}")
         cutter = record["taxonomy_5"] == "cutout_only"
+        check_pieces(root, folder, record)
         for mesh in (("3dpr.stl", "true.stl") if cutter else ("3dpr.stl",)):
             if sha256(folder / mesh) != sha256(leaves[taxonomy_id] / mesh):
                 raise ValueError(f"Stale leaf mesh: {taxonomy_id}/{mesh}")
@@ -103,6 +159,7 @@ def main(**kwargs):
         if not cutter:
             assembly = folder / "assembly"
             manifest = json.loads((assembly / "assembly_manifest.json").read_text(encoding="utf-8"))
+            check_inventory(root, assembly, manifest)
             if manifest["production_stl_sha256"] != sha256(folder / "3dpr.stl"):
                 raise ValueError(f"Stale illustrated geometry: {taxonomy_id}")
             if record["taxonomy_5"] == "box_width_only":
@@ -129,6 +186,7 @@ def main(**kwargs):
     for page in nav.rglob("README.md"):
         check_readme(page)
     check_readme(root / "README.md")
+    check_readme(root / "README_AI.md")
     check_readme(root / "BUILD.md")
     check_readme(root / "output/main/README.md")
     assert check_print_index(root, root / "output/main") == expected_plates

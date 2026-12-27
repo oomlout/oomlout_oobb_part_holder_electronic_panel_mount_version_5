@@ -1,0 +1,23 @@
+parent: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth
+index: 4
+role: back_plate_both
+name: Both openings
+folder: part_4
+step: 4
+links:
+  a: https://oom.lt/a/3yg1wq_4
+  bip: https://oom.lt/bip/grace_economy_blur_order_4
+  md5: https://oom.lt/md5/6568c4_4
+  oomp: https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_4
+usage: Choose plate 3 in the box 3MF for this rear and one body. The nut pockets and
+  countersinks face out.
+accessory_nuts: 6
+plates:
+- 3
+prefix: back_plate_both_
+hashes:
+  3dpr.stl: 1ed356f39af7b7256b5489794539855b0a55c165fd11d8b64c29e518e3103fab
+  3dpr.scad: 2a07ed075df81a29cd2e052d16788a9880a0ec29b556f2dbcd5adf30fd7ba25d
+  true.stl: c7a62895fb57594cee66167346e3db0b282a3333aedd6bb95d0356fc57c3f1e2
+  true.scad: cf9790ae4cc65099e31a099635fdf751a02d291c3bdbd75ec0c967c153d4d34c
+preview_sha256: 36630743f9a413391c01145446a93b1e4f45c7edddbe42853ac124a904297ea0

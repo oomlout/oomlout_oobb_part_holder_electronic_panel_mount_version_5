@@ -143,6 +143,9 @@ def holder_entries(device, **kwargs):
 
 
 def main(**kwargs):
+    from working_populate import apply_record, DIRECTORY
+    match = kwargs.get("part_filter", "") or kwargs.get("filter", "")
+    definition_dir = kwargs.get("definition_dir", DIRECTORY)
     root = catalog_root(**kwargs)
     files = sorted((root / "parts").glob("*/working.yaml"))
     if not files:
@@ -153,7 +156,10 @@ def main(**kwargs):
         if device["id"] != path.parent.name:
             raise ValueError(f"Catalog ID does not match its directory at {path}")
         for entry in holder_entries(device, **kwargs):
-            entries.append(entry)
+            if not match or match in build_oomp_id(entry):
+                entries.append(apply_record(entry=entry, device=device, definition_dir=definition_dir, options=kwargs))
+    if not entries:
+        raise ValueError(f"No panel-mount entries match {match!r}")
     part_ids = [build_oomp_id(entry) for entry in entries]
     if len(set(part_ids)) != len(part_ids):
         raise ValueError("Duplicate holder ID after removing device dimensions. Give the devices distinct catalog model names.")

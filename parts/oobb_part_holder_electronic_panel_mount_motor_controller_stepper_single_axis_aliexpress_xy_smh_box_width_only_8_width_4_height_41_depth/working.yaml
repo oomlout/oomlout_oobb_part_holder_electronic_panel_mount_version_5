@@ -25,6 +25,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: graceeconomyblur
 bip_39_3_word_space: grace economy blur
 bip_39_3_word_underscore: grace_economy_blur
+bip_39_4_word_array:
+- grace
+- economy
+- blur
+- order
+bip_39_4_word_no_space: graceeconomyblurorder
+bip_39_4_word_space: grace economy blur order
+bip_39_4_word_underscore: grace_economy_blur_order
 bip_39_full_array:
 - grace
 - economy
@@ -54,8 +62,9 @@ md5_10_upper: 6568C461CE
 md5_5: 6568c
 md5_5_upper: 6568C
 md5_6: 6568c4
-md5_6_alpha: 3yg1w
-md5_6_alpha_upper: 3YG1W
+md5_6_alpha: 3yg1wq
+md5_6_alpha_legacy: 3yg1w
+md5_6_alpha_upper: 3YG1WQ
 md5_6_upper: 6568C4
 name: Oobb Part Holder Electronic Panel Mount Motor Controller Stepper Single Axis
   Aliexpress Xy Smh Box Width Only 8 Width 4 Height 41 Depth
@@ -106,6 +115,40 @@ oobb_details:
   wire_height_mm: 30
   wire_width_mm: 30
 oomp_key: oomp_oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth
+printed_pieces:
+- index: 1
+  name: Box body
+  plates:
+  - 1
+  - 2
+  - 3
+  prefix: body_
+  role: body
+  step: 1
+- accessory_nuts: 4
+  index: 2
+  name: Bottom wire opening
+  plates:
+  - 1
+  prefix: back_plate_
+  role: back_plate
+  step: 4
+- accessory_nuts: 2
+  index: 3
+  name: OOBB Electronics window
+  plates:
+  - 2
+  prefix: back_plate_electronics_
+  role: back_plate_electronics
+  step: 4
+- accessory_nuts: 6
+  index: 4
+  name: Both openings
+  plates:
+  - 3
+  prefix: back_plate_both_
+  role: back_plate_both
+  step: 4
 source_device_url: https://github.com/oomlout/oomp_electronic_panel_mount_version_5/tree/main/parts/electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 source_oomp_id: electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 taxonomy_1: oobb

@@ -1,0 +1,23 @@
+parent: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth
+index: 2
+role: back_plate
+name: Bottom wire opening
+folder: part_2
+step: 4
+links:
+  a: https://oom.lt/a/3yg1wq_2
+  bip: https://oom.lt/bip/grace_economy_blur_order_2
+  md5: https://oom.lt/md5/6568c4_2
+  oomp: https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_2
+usage: Choose plate 1 in the box 3MF for this rear and one body. The nut pockets and
+  countersinks face out.
+accessory_nuts: 4
+plates:
+- 1
+prefix: back_plate_
+hashes:
+  3dpr.stl: 4bbece1df17431c284fae41bc77aba260ccadbafe4544dfb5275463158ed1f30
+  3dpr.scad: d46a687f2f60ff649043e3b883e1cf685bb48f12b79efe57f24e406be92f245a
+  true.stl: 62e2bc0068aad79ba63794f9484f3e21a1ec9035a70797660c71eb0ac7cbf5b0
+  true.scad: 95c7fb7e4dfecc6bdacd3a57d3561b594e5770dcc3f76dc7ef8253b24dbc8905
+preview_sha256: e82691d416d0b615bd9a6b46b61906748fa7efebdb563e4753078b4aa63cc779

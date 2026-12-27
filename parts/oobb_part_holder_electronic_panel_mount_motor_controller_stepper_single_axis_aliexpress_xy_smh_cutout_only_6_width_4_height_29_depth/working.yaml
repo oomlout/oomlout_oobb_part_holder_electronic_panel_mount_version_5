@@ -20,6 +20,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: garlicvoiceforward
 bip_39_3_word_space: garlic voice forward
 bip_39_3_word_underscore: garlic_voice_forward
+bip_39_4_word_array:
+- garlic
+- voice
+- forward
+- coil
+bip_39_4_word_no_space: garlicvoiceforwardcoil
+bip_39_4_word_space: garlic voice forward coil
+bip_39_4_word_underscore: garlic_voice_forward_coil
 bip_39_full_array:
 - garlic
 - voice
@@ -49,8 +57,9 @@ md5_10_upper: 5FDEAD6F16
 md5_5: 5fdea
 md5_5_upper: 5FDEA
 md5_6: 5fdead
-md5_6_alpha: 3qnxp
-md5_6_alpha_upper: 3QNXP
+md5_6_alpha: 3qnxpj
+md5_6_alpha_legacy: 3qnxp
+md5_6_alpha_upper: 3QNXPJ
 md5_6_upper: 5FDEAD
 name: Oobb Part Holder Electronic Panel Mount Motor Controller Stepper Single Axis
   Aliexpress Xy Smh Cutout Only 6 Width 4 Height 29 Depth
@@ -79,6 +88,14 @@ oobb_details:
   width_cutout_mm: 81.6
   width_mm: 86
 oomp_key: oomp_oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_cutout_only_6_width_4_height_29_depth
+printed_pieces:
+- index: 1
+  name: Clip-in cutter
+  plates:
+  - 1
+  prefix: ''
+  role: cutter
+  step: null
 source_device_url: https://github.com/oomlout/oomp_electronic_panel_mount_version_5/tree/main/parts/electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 source_oomp_id: electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 taxonomy_1: oobb

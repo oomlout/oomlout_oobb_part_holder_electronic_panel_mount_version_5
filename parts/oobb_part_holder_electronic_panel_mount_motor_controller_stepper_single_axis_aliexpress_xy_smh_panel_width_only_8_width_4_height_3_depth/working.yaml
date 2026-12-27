@@ -21,6 +21,14 @@ bip_39_3_word_array:
 bip_39_3_word_no_space: shedarrestanalyst
 bip_39_3_word_space: shed arrest analyst
 bip_39_3_word_underscore: shed_arrest_analyst
+bip_39_4_word_array:
+- shed
+- arrest
+- analyst
+- category
+bip_39_4_word_no_space: shedarrestanalystcategory
+bip_39_4_word_space: shed arrest analyst category
+bip_39_4_word_underscore: shed_arrest_analyst_category
 bip_39_full_array:
 - shed
 - arrest
@@ -50,8 +58,9 @@ md5_10_upper: C5418C2112
 md5_5: c5418
 md5_5_upper: C5418
 md5_6: c5418c
-md5_6_alpha: 7p2to
-md5_6_alpha_upper: 7P2TO
+md5_6_alpha: 7p2ton
+md5_6_alpha_legacy: 7p2to
+md5_6_alpha_upper: 7P2TON
 md5_6_upper: C5418C
 name: Oobb Part Holder Electronic Panel Mount Motor Controller Stepper Single Axis
   Aliexpress Xy Smh Panel Width Only 8 Width 4 Height 3 Depth
@@ -80,6 +89,14 @@ oobb_details:
   width_cutout_mm: 81.6
   width_mm: 86
 oomp_key: oomp_oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth
+printed_pieces:
+- index: 1
+  name: Side-mount panel
+  plates:
+  - 1
+  prefix: ''
+  role: holder
+  step: 1
 source_device_url: https://github.com/oomlout/oomp_electronic_panel_mount_version_5/tree/main/parts/electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 source_oomp_id: electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 taxonomy_1: oobb

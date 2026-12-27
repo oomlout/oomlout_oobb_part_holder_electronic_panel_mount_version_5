@@ -213,7 +213,8 @@ def main(**kwargs):
         if box:
             for prefix, plate in REAR_PLATES.items():
                 pieces[prefix] = (get_back_plate, dict(rear_plate=plate))
-        with TemporaryDirectory(dir=folder) as temporary:
+        # Keep OpenSCAD paths short even for full taxonomy IDs on Windows.
+        with TemporaryDirectory(dir=root) as temporary:
             outputs = []
             staging = Path(temporary) / "cad"
             staging.mkdir()

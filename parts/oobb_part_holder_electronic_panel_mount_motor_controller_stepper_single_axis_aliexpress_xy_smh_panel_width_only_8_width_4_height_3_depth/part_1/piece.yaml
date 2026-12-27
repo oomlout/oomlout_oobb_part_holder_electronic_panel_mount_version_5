@@ -1,0 +1,21 @@
+parent: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth
+index: 1
+role: holder
+name: Side-mount panel
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/7p2ton_1
+  bip: https://oom.lt/bip/shed_arrest_analyst_category_1
+  md5: https://oom.lt/md5/c5418c_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_width_only_8_width_4_height_3_depth_1
+usage: Print once for one panel. The controller is purchased separately.
+plates:
+- 1
+prefix: ''
+hashes:
+  3dpr.stl: abb8139e7abb38e54b10d5c62fabd63bb61ddd2da897ce4a703a137f276f228c
+  3dpr.scad: 12b8d25740ab58bd2925021800b4f8592c878a6d2ffcb228aef81e3afd09e619
+  true.stl: 4dfefadc0055e57f9468a1c1a3214bce312a4d64fe40dae56aa232157cb90538
+  true.scad: a75c40c0dc91a7af75c9b9fb93342722a411c6f3169b2a014ab92cb27c1f9450
+preview_sha256: 215fcd22e15ce70eb7e5de2ae914cfaa0655cba0bbea447ef075f897d2ec6eed

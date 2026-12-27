@@ -1,0 +1,24 @@
+parent: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth
+index: 1
+role: body
+name: Box body
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/3yg1wq_1
+  bip: https://oom.lt/bip/grace_economy_blur_order_1
+  md5: https://oom.lt/md5/6568c4_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_1
+usage: Use one body with any one of the three rear plates. Each box 3MF plate already
+  includes this body.
+plates:
+- 1
+- 2
+- 3
+prefix: body_
+hashes:
+  3dpr.stl: d03bde7e0a7846e2a95752536fa1a83a2e8f9316ce40cfddc47ae9d3dfa8f452
+  3dpr.scad: f6407eec170aae273730b33273616663af3d05f31bd09057e18c2e55ecf9d568
+  true.stl: 911c9ccec7a33c71768fcd1ebee32851c66780f7508ca3e8572d3022dbcb1961
+  true.scad: f48fd1c0473546df4852fead0b879d24f2d8503a315ddf0f66228c84ac73e1b2
+preview_sha256: c57f450eecee39f40c800344c40c5547fe828fe608224022529457bfe6bc4a83

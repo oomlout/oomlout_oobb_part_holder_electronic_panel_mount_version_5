@@ -1,11 +1,136 @@
 {
+  "rear_options": [
+    {
+      "key": "plate",
+      "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+      "name": "Bottom wire opening",
+      "quantity": 1,
+      "index": 2,
+      "md5_6_alpha": "3yg1wq_2",
+      "short_url": "https://oom.lt/a/3yg1wq_2",
+      "short_label": "oom.lt/a/3yg1wq_2",
+      "links": {
+        "a": "https://oom.lt/a/3yg1wq_2",
+        "bip": "https://oom.lt/bip/grace_economy_blur_order_2",
+        "md5": "https://oom.lt/md5/6568c4_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+      "source_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+      "plates": [
+        1
+      ],
+      "step": 4,
+      "accessory_nuts": 4
+    },
+    {
+      "key": "plate",
+      "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_3",
+      "name": "OOBB Electronics window",
+      "quantity": 1,
+      "index": 3,
+      "md5_6_alpha": "3yg1wq_3",
+      "short_url": "https://oom.lt/a/3yg1wq_3",
+      "short_label": "oom.lt/a/3yg1wq_3",
+      "links": {
+        "a": "https://oom.lt/a/3yg1wq_3",
+        "bip": "https://oom.lt/bip/grace_economy_blur_order_3",
+        "md5": "https://oom.lt/md5/6568c4_3",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_3"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_3",
+      "source_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_3",
+      "plates": [
+        2
+      ],
+      "step": 4,
+      "accessory_nuts": 2
+    },
+    {
+      "key": "plate",
+      "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_4",
+      "name": "Both openings",
+      "quantity": 1,
+      "index": 4,
+      "md5_6_alpha": "3yg1wq_4",
+      "short_url": "https://oom.lt/a/3yg1wq_4",
+      "short_label": "oom.lt/a/3yg1wq_4",
+      "links": {
+        "a": "https://oom.lt/a/3yg1wq_4",
+        "bip": "https://oom.lt/bip/grace_economy_blur_order_4",
+        "md5": "https://oom.lt/md5/6568c4_4",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_4"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_4",
+      "source_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_4",
+      "plates": [
+        3
+      ],
+      "step": 4,
+      "accessory_nuts": 6
+    }
+  ],
+  "source_hashes": {
+    "working_populate.py": "76a261b1dad7d048de0f69a93b5e583b0cd86bfc6dc6448b5be4614d8180a9ad",
+    "working_oomp_populate.py": "0db3de24137047c1894dd582bd6a7d6264a4d726284be7d78528240abe1b216f",
+    "working_oomp.py": "9499abaa8b90f081e9bb50bb438c1122e5036901d8e517d760b9a79d91a01fc2",
+    "working_scad.py": "b1f8d3e558ed54b52f05099b9c3c17c5a7657df0ca85c2efeae8aa83a3ee223c",
+    "working_printed_pieces.py": "342512cc4b0e10abea8c83c64b0ef308cf939f71f6db126ae6e288fd8a4c1dfa",
+    "working_pieces.py": "680831c5d1ff8a6ca2736f3b8ea6a2de29b326bcfda8ae7892a623bbddb0b324",
+    "working_presentation.py": "dccd530ef164d6532668f957cb5d11a1290a8c9b8b16f184c8e62212eec77a2b",
+    "working_render_cache.py": "1caf018b45b28cae6a6c79d2f826f48637194f84aabd3b55909424dd707ccb79",
+    "working_3mf.py": "c47b9a9b43e3c56f8ff6e8b8bec7296ce7435d8e35f868af4c75bd9df955deef",
+    "oomp_labels.py": "5a30fbd4ab9be3597fb61661082be3aac1d9c2a879194afee2331295f8b3e5f1",
+    "bip_39_wordlist.txt": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+    "config/part_details/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/working.yaml": "153d6ce1450fa26b179d19dbcf37ceae0833ea37c2975961fd5a9dad2fa45198",
+    "parts_source/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/working.yaml": "050c277b7da83ca85c6c21c11c51971f568d951fbe4619e091dc832a6c8be045",
+    "presentation/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "presentation/assembly_book_sheets.py": "31f1b75406e28dbc53ff19ec5f9cc1f6ed3981de536b25318334fbbb3164e240",
+    "presentation/assembly_booklet.py": "6d54e6203f6170b70791d4a0a8909e2382cbdbf9510ad4b2bf136a5622d3b964",
+    "presentation/assembly_offline.py": "bcd02fa9fd5cc009bff9b0597f7c2c275eee419426af68500f744fcb3ecedbd5",
+    "presentation/assembly_viewer.html": "c901ad727cf12e0691f873818adcc3b70d8ac20b7f3a9bbb575bd6f6ac8aa590",
+    "presentation/assembly_viewer.py": "7cb4ceeff137c51941c5986f9afe38544f5f454741285b278aa2f369913fba05",
+    "presentation/m3x12_countersunk.glb": "bc2af6ee25191b77ab5941080ea95887016d87180b1a8550fde051bf8003a93f",
+    "presentation/oomlout-LOGO-unshaded-vector.svg": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
+    "presentation/render_holder.py": "25afbb1fe96c1462573a1f2baace157fea3d3e2c56002bb56143ff68b46bbba5",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/working.yaml": "f82684f8e794613230c86118ef75a76470b28836a082223928f088b9c38b075a",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/pieces.json": "c9d45e14fc3ab64cb44d8a432b41d3a91c8ab59d516cf00094e6ff7c39335aaf",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/3dpr.stl": "8baf2713679a7b8fa64dc8169ad3fa78b061bc1e08fd1396f3d8095e2052b84f",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_3dpr.stl": "4bbece1df17431c284fae41bc77aba260ccadbafe4544dfb5275463158ed1f30",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_both_3dpr.stl": "1ed356f39af7b7256b5489794539855b0a55c165fd11d8b64c29e518e3103fab",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate_electronics_3dpr.stl": "a5c0817b97457a1bd3a97e67d70be2c76b119460343902829709c6a0a632715c",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/body_3dpr.stl": "d03bde7e0a7846e2a95752536fa1a83a2e8f9316ce40cfddc47ae9d3dfa8f452",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_1/3dpr.png": "c57f450eecee39f40c800344c40c5547fe828fe608224022529457bfe6bc4a83",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2/3dpr.png": "e82691d416d0b615bd9a6b46b61906748fa7efebdb563e4753078b4aa63cc779",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_3/3dpr.png": "3d1fff558588eed6870300e47decbdfafb6622f32d4c12437d3a8414722f77a1",
+    "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_4/3dpr.png": "36630743f9a413391c01145446a93b1e4f45c7edddbe42853ac124a904297ea0"
+  },
   "configuration_title": "Side-mount box / XY-SMH",
   "parts": {
     "holder": {
       "key": "holder",
-      "name": "Side-mount box",
-      "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth",
-      "quantity": 1
+      "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_1",
+      "name": "Box body",
+      "quantity": 1,
+      "index": 1,
+      "md5_6_alpha": "3yg1wq_1",
+      "short_url": "https://oom.lt/a/3yg1wq_1",
+      "short_label": "oom.lt/a/3yg1wq_1",
+      "links": {
+        "a": "https://oom.lt/a/3yg1wq_1",
+        "bip": "https://oom.lt/bip/grace_economy_blur_order_1",
+        "md5": "https://oom.lt/md5/6568c4_1",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_1"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_1",
+      "source_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_1",
+      "plates": [
+        1,
+        2,
+        3
+      ],
+      "step": 1,
+      "accessory_nuts": 0
     },
     "device": {
       "key": "device",
@@ -21,9 +146,26 @@
     },
     "plate": {
       "key": "plate",
-      "name": "Rear cable plate",
+      "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+      "name": "Bottom wire opening",
       "quantity": 1,
-      "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate"
+      "index": 2,
+      "md5_6_alpha": "3yg1wq_2",
+      "short_url": "https://oom.lt/a/3yg1wq_2",
+      "short_label": "oom.lt/a/3yg1wq_2",
+      "links": {
+        "a": "https://oom.lt/a/3yg1wq_2",
+        "bip": "https://oom.lt/bip/grace_economy_blur_order_2",
+        "md5": "https://oom.lt/md5/6568c4_2",
+        "oomp": "https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_2"
+      },
+      "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+      "source_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+      "plates": [
+        1
+      ],
+      "step": 4,
+      "accessory_nuts": 4
     },
     "nut": {
       "key": "nut",
@@ -112,31 +254,34 @@
     "cover_subtitle": "XY-SMH / 8 x 4 OOBB",
     "project_name": "oomlout_oobb_part_holder_electronic_panel_mount_version_5",
     "project_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5",
+    "holder_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth",
+    "viewer_url": "https://oomlout.github.io/oomlout_oobb_part_holder_electronic_panel_mount_version_5/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/assembly/assembly_instructions.html",
+    "parts_title": "Parts for plate 1",
     "logo_svg": "oomlout-LOGO-unshaded-vector.svg",
     "logo_symbol_subpaths": 3,
     "summary_view": "joined",
     "signature_pages": 4,
     "summary_step": true,
-    "summary_title": "Printed part",
+    "summary_title": "Body and one rear plate",
     "hardware_title": "Device and fasteners",
     "details_title": "Installation notes",
     "viewer_layout": "a4-landscape-four-step",
     "details": [
-      "Front opening: 81.6 x 40.6 mm. Retaining shoulder: 3 mm.",
-      "Device envelope: 86 x 45 x 28 mm.",
-      "The gray envelope shows insertion direction. The catalog supplies dimensions only. Controls and clips are omitted.",
-      "The compact OOMP code identifies the purchased device. Its link opens the source catalog record.",
-      "The print STL contains the body and all three rear plates. Choose one plate for assembly and secure it with two M3 screws.",
-      "Clip engagement and physical fit still need a sample print.",
-      "Regenerate the CAD, booklet and offline viewer with python make_all.py.",
+      "The 81.6 \u00d7 40.6 mm opening has a 3 mm retaining shoulder.",
+      "The gray 86 \u00d7 45 \u00d7 28 mm device envelope omits controls and clips.",
+      "Choose one plate in the box 3MF. Each includes a body and one rear plate. The combined STL contains all three rear options.",
+      "1. Print the body and your choice of rear plate. Slide one M3 nut into the middle side slot on each body rail.",
+      "2. With the device disconnected, align its body with the opening. Keep the bezel outside the holder.",
+      "3. Press the body straight into the opening until the bezel sits flat. Check that the clips engage before mounting the holder.",
+      "4. If fitting an accessory, drop its M3 nuts into the plate from the rear and fasten the accessory from inside. Route the wires, seat the flat faces together, and fit two M3 \u00d7 12 mm countersunk screws from the rear.",
+      "Choose chassis fasteners for the receiving structure. Check clip engagement on a sample print.",
       "AI-generated CAD images and instructions. Errors possible.",
-      "Choose the bottom wire opening, the small top-right OOBB Electronics window, or both. The flat faces mate together.",
-      "Load four optional M3 patch-panel nuts at the bottom opening and two M3 accessory nuts at the electronics window, as applicable. Drop them in from the rear."
+      "The pictures show plate 1. Substitute either alternative at step 4. The flat faces mate together."
     ],
     "viewer_start": "page-01"
   },
   "production_stl_sha256": "8baf2713679a7b8fa64dc8169ad3fa78b061bc1e08fd1396f3d8095e2052b84f",
-  "logo_sha256": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+  "logo_sha256": "f4e85602791944376889a7337718986695f4ee0fd99dfd3bf0ae73445ebdc3ef",
   "body_stl_sha256": "d03bde7e0a7846e2a95752536fa1a83a2e8f9316ce40cfddc47ae9d3dfa8f452",
   "rear_plate_stl_sha256": {
     "back_plate_": "4bbece1df17431c284fae41bc77aba260ccadbafe4544dfb5275463158ed1f30",
@@ -147,15 +292,51 @@
     "printed": [
       {
         "key": "holder",
-        "name": "Side-mount box",
-        "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth",
-        "quantity": 1
+        "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_1",
+        "name": "Box body",
+        "quantity": 1,
+        "index": 1,
+        "md5_6_alpha": "3yg1wq_1",
+        "short_url": "https://oom.lt/a/3yg1wq_1",
+        "short_label": "oom.lt/a/3yg1wq_1",
+        "links": {
+          "a": "https://oom.lt/a/3yg1wq_1",
+          "bip": "https://oom.lt/bip/grace_economy_blur_order_1",
+          "md5": "https://oom.lt/md5/6568c4_1",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_1"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_1",
+        "source_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_1",
+        "plates": [
+          1,
+          2,
+          3
+        ],
+        "step": 1,
+        "accessory_nuts": 0
       },
       {
         "key": "plate",
-        "name": "Rear cable plate",
+        "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+        "name": "Bottom wire opening",
         "quantity": 1,
-        "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/back_plate"
+        "index": 2,
+        "md5_6_alpha": "3yg1wq_2",
+        "short_url": "https://oom.lt/a/3yg1wq_2",
+        "short_label": "oom.lt/a/3yg1wq_2",
+        "links": {
+          "a": "https://oom.lt/a/3yg1wq_2",
+          "bip": "https://oom.lt/bip/grace_economy_blur_order_2",
+          "md5": "https://oom.lt/md5/6568c4_2",
+          "oomp": "https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth_2"
+        },
+        "identity_source": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+        "source_url": "https://github.com/oomlout/oomlout_oobb_part_holder_electronic_panel_mount_version_5/tree/main/parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_box_width_only_8_width_4_height_41_depth/part_2",
+        "plates": [
+          1
+        ],
+        "step": 4,
+        "accessory_nuts": 4
       }
     ],
     "hardware": [

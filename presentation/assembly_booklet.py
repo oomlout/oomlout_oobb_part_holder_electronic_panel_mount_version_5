@@ -208,6 +208,19 @@ def publish(**kwargs):
                 pdf.circle(25*mm, top-1.6*mm, .65*mm, fill=1, stroke=0)
                 used = text(detail, 30*mm, top, page_w-55*mm, 12*mm, 9)
                 top -= used+5*mm
+            if data["rear_options"]:
+                if top < 71*mm:
+                    raise ValueError("Rear plate choices overlap installation notes")
+                for number, part in enumerate(data["rear_options"], 1):
+                    left = (23 + (number-1)*85)*mm
+                    border(left, 16*mm, 80*mm, 52*mm, main=False)
+                    text(f"Plate {number}   /   {part['name']}", left+4*mm, 64*mm, 72*mm, 7*mm, 9, medium)
+                    thumbnail = output.parent / f"part_{part['index']}" / "3dpr.png"
+                    pdf.drawImage(ImageReader(str(thumbnail)), left+4*mm, 29*mm, 72*mm, 30*mm,
+                                  preserveAspectRatio=True, mask="auto")
+                    text(f"Optional M3 nuts   {part['accessory_nuts']}", left+4*mm, 27*mm, 72*mm, 5*mm, 8)
+                    text(part["short_label"], left+4*mm, 22*mm, 72*mm, 5*mm, 8, mono)
+                    pdf.linkURL(part["source_url"], (left,16*mm,left+80*mm,68*mm), thickness=0)
         elif kind == "instructions":
             for slot in range(per_page):
                 index = page["group"]*per_page+slot

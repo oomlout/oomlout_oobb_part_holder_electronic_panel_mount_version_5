@@ -27,6 +27,14 @@ oobb_details:
   width: 8
   width_cutout_mm: 81.6
   width_mm: 86
+printed_pieces:
+- index: 1
+  name: Four-sided panel
+  plates:
+  - 1
+  prefix: ''
+  role: holder
+  step: 1
 source_oomp_id: electronic_panel_mount_motor_controller_stepper_single_axis_86_mm_width_45_mm_height_28_mm_depth_aliexpress_xy_smh
 taxonomy_1: oobb
 taxonomy_10: ''

@@ -1,0 +1,21 @@
+parent: oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth
+index: 1
+role: holder
+name: Four-sided panel
+folder: part_1
+step: 1
+links:
+  a: https://oom.lt/a/191ftp_1
+  bip: https://oom.lt/bip/cactus_lounge_horror_follow_1
+  md5: https://oom.lt/md5/201089_1
+  oomp: https://oom.lt/oomp/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth_1
+usage: Print once for one panel. The controller is purchased separately.
+plates:
+- 1
+prefix: ''
+hashes:
+  3dpr.stl: 6e4cef92620dcda62f85bca906c875378b5137b57a502f9b4cf060f1daeaff24
+  3dpr.scad: 0710833c61fb5d29013265156dac5003141c72b930f19ec183ceca71c6678498
+  true.stl: ecf705d6c63a119d19a53a9758bc12e317895ef414b4169f6f20fad8c378d86e
+  true.scad: 3a60537f8d9c1e01f7bf0eb534c714f7eaef21ce3c340087a7af60c35f59ccde
+preview_sha256: 82ec4484fe76901cdfafa8f0c3cf7903fe824fb3df3b1f8797e57103167ee4b8
