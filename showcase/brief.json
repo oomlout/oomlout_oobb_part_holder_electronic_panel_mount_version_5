@@ -1,44 +1,6 @@
 {
   "home": "README.md",
-  "id": "oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth",
-  "example": "a control panel with the XY-SMH fitted",
-  "purpose": "Mount an XY-SMH stepper controller through a faceplate or enclose the rear body. Select the panel or box by the space available behind the front face.",
-  "caption": "The photo shows the workshop build. The Blender view places the four-sided panel on a control box, with the dial above the bezel and the wiring behind.",
-  "check": "The pictured panel has an 81.6 × 40.6 mm opening. Check the body separately from the 86 × 45 mm bezel.",
-  "verify": "Compare the cutout and clip positions against the actual controller. For the enclosed variant, check rear clearance with the intended cable exit.",
-  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
-  "source": "After editing the definition, run this in the project Python environment. A selected build can also refresh shared outputs.\n\n~~~python\nfrom action_make_all import main\nmain(filter='{id}')\n~~~",
-  "photo": "[![Workshop photo of an XY-SMH controller in a teal OOBB holder](presentation/images/image_main/readme.jpg)](source_file/image_main/working.jpg)",
-  "photo_path": "presentation/images/image_main/readme.jpg",
-  "links": [
-    [
-      "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/",
-      "Example design"
-    ],
-    [
-      "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/working.3mf",
-      "Print project"
-    ],
-    [
-      "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/3dpr.stl",
-      "Print layout"
-    ],
-    [
-      "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/assembly/assembly_instructions.html",
-      "Offline guide"
-    ],
-    [
-      "parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/assembly/assembly_instructions.pdf",
-      "Assembly PDF"
-    ],
-    [
-      "navigation_oobb/",
-      "Browse sizes"
-    ]
-  ],
   "mode": "design",
-  "image": "showcase/in-use.jpg",
-  "scene": "showcase/workshop.blend",
   "render": [
     "blender",
     "-b",
@@ -51,7 +13,6 @@
     "-P",
     "showcase/studio.py"
   ],
-  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.",
   "extra": [],
   "exclude": []
 }

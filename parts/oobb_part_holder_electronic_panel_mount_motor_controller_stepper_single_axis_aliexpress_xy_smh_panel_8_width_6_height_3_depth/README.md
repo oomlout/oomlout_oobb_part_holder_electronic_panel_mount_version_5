@@ -2,6 +2,10 @@
 # XY-SMH · Four-sided panel
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — The pictured panel has an 81.6 × 40.6 mm opening. Check the body separately from the 86 × 45 mm bezel.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 
