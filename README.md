@@ -1,6 +1,22 @@
 <!-- oobb-presentation:start -->
 # OOBB panel-mount electronics holders
 
+<!-- workshop:start -->
+Mount an XY-SMH stepper controller through a faceplate or enclose the rear body. Select the panel or box by the space available behind the front face.
+
+[Example design](parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/) · [Print project](parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/working.3mf) · [Print layout](parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/3dpr.stl) · [Offline guide](parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![Workshop photo of an XY-SMH controller in a teal OOBB holder](presentation/images/image_main/readme.jpg)](source_file/image_main/working.jpg)
+
+[![a control panel with the XY-SMH fitted](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The photo shows the workshop build. The Blender view places the four-sided panel on a control box, with the dial above the bezel and the wiring behind.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — The pictured panel has an 81.6 × 40.6 mm opening. Check the body separately from the 86 × 45 mm bezel.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · [OOMP hardware sources](showcase/SOURCES.md) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 AI-generated CAD images and instructions. Errors possible.
 
 ## Summary
@@ -13,7 +29,6 @@ This is an entirely AI-generated coding project. The source code is largely unre
 
 [Installation guides](#assembly) · [Printer projects](output/main/) · [Rebuild notes](README_AI.md)
 
-[![Workshop photo of an XY-SMH controller in a teal OOBB holder](presentation/images/image_main/readme.jpg)](source_file/image_main/working.jpg)
 
 [XY-SMH four-sided panel](parts/oobb_part_holder_electronic_panel_mount_motor_controller_stepper_single_axis_aliexpress_xy_smh_panel_8_width_6_height_3_depth/)
 
